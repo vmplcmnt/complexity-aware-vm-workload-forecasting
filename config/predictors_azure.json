@@ -1,0 +1,80 @@
+{
+  "families": [
+    "persistence",
+    "moving_average",
+    "ses",
+    "ols",
+    "ridge",
+    "mlp",
+    "lstm",
+    "dlinear",
+    "patchtst"
+  ],
+  "batch_size": 400,
+  "epochs": 100,
+  "patience": 10,
+  "checkpoint_metric": "mae",
+  "device": "cpu",
+  "threads": 1,
+  "settings": {
+    "persistence": [
+      {}
+    ],
+    "moving_average": [
+      {
+        "window": 6
+      }
+    ],
+    "ses": [
+      {
+        "alpha": 0.2
+      }
+    ],
+    "ols": [
+      {}
+    ],
+    "ridge": [
+      {
+        "alpha": 10.0
+      }
+    ],
+    "mlp": [
+      {
+        "lr": 0.0003,
+        "weight_decay": 0,
+        "hidden_sizes": [
+          300,
+          200
+        ]
+      }
+    ],
+    "lstm": [
+      {
+        "lr": 0.001,
+        "weight_decay": 0,
+        "dropout": 0.15,
+        "hidden_size": 64,
+        "num_layers": 2
+      }
+    ],
+    "dlinear": [
+      {
+        "lr": 0.0003,
+        "weight_decay": 0,
+        "kernel": 25
+      }
+    ],
+    "patchtst": [
+      {
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "patch_len": 24,
+        "stride": 12,
+        "d_model": 128,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.2
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "azure_a2_all_models",
+  "dataset": "azure",
+  "input_kind": "public",
+  "raw_dir": "dataset/raw/azure",
+  "stability_repeats": 25,
+  "windows": {
+    "history": 144,
+    "horizon": 3,
+    "stride": 72,
+    "grid_history": 288,
+    "grid_horizon": 24,
+    "grid_histories": [
+      48,
+      72,
+      144,
+      288
+    ],
+    "split_fractions": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "minimum_duration_hours": 240,
+    "cohort_fraction": 0.3,
+    "max_history_gap": 3
+  },
+  "clustering": {
+    "k": 3,
+    "mab_width": 4,
+    "gamma": 10,
+    "n_init": 10,
+    "max_iter": 300,
+    "tolerance": 0.0001
+  },
+  "predictor_config": "predictors_all.json",
+  "routing": {
+    "metric": "mae",
+    "tolerance": 0.05
+  },
+  "timing": {
+    "device": "cpu",
+    "selection_batch": 32,
+    "evaluation_batch": 64,
+    "pool_size": 10000,
+    "warmups": 2,
+    "passes": 5
+  },
+  "storage": {
+    "retain_repeat_arrays": false
+  },
+  "predictors": {
+    "checkpoint_metric": "mae",
+    "settings": {
+      "seasonal_naive": {
+        "period": [
+          144,
+          288
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "gwa_g1",
+  "dataset": "gwa",
+  "input_kind": "public",
+  "raw_dir": "dataset/raw/gwa",
+  "stability_repeats": 25,
+  "windows": {
+    "history": 144,
+    "horizon": 24,
+    "stride": 18,
+    "grid_history": 144,
+    "grid_horizon": 24,
+    "grid_histories": [
+      144
+    ],
+    "split_fractions": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "minimum_duration_hours": 240,
+    "cohort_fraction": 1,
+    "max_history_gap": 3
+  },
+  "clustering": {
+    "k": 2,
+    "mab_width": 10,
+    "gamma": 2.5,
+    "n_init": 10,
+    "max_iter": 300,
+    "tolerance": 0.0001
+  },
+  "predictor_config": "predictors_gwa.json",
+  "routing": {
+    "metric": "rmse",
+    "tolerance": 0.02
+  },
+  "timing": {
+    "device": "cpu",
+    "selection_batch": 32,
+    "evaluation_batch": 32,
+    "pool_size": 10000,
+    "warmups": 2,
+    "passes": 5
+  },
+  "storage": {
+    "retain_repeat_arrays": false
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "fixed": {
+    "cohort": 20261016,
+    "timing": 20261112,
+    "profile": 20261016,
+    "synthetic": 20261021
+  },
+  "profiles": {
+    "azure": {
+      "fixed": {},
+      "main": {
+        "clustering": 20261016,
+        "training": 20261016
+      }
+    },
+    "gwa": {
+      "fixed": {},
+      "main": {
+        "clustering": 203923,
+        "training": 203923
+      }
+    }
+  },
+  "repeats": [
+    {
+      "clustering": 204001,
+      "training": 205001
+    },
+    {
+      "clustering": 204002,
+      "training": 205002
+    },
+    {
+      "clustering": 204003,
+      "training": 205003
+    },
+    {
+      "clustering": 204004,
+      "training": 205004
+    },
+    {
+      "clustering": 204005,
+      "training": 205005
+    },
+    {
+      "clustering": 204006,
+      "training": 205006
+    },
+    {
+      "clustering": 204007,
+      "training": 205007
+    },
+    {
+      "clustering": 204008,
+      "training": 205008
+    },
+    {
+      "clustering": 204009,
+      "training": 205009
+    },
+    {
+      "clustering": 204010,
+      "training": 205010
+    },
+    {
+      "clustering": 204011,
+      "training": 205011
+    },
+    {
+      "clustering": 204012,
+      "training": 205012
+    },
+    {
+      "clustering": 204013,
+      "training": 205013
+    },
+    {
+      "clustering": 204014,
+      "training": 205014
+    },
+    {
+      "clustering": 204015,
+      "training": 205015
+    },
+    {
+      "clustering": 204016,
+      "training": 205016
+    },
+    {
+      "clustering": 204017,
+      "training": 205017
+    },
+    {
+      "clustering": 204018,
+      "training": 205018
+    },
+    {
+      "clustering": 204019,
+      "training": 205019
+    },
+    {
+      "clustering": 204020,
+      "training": 205020
+    },
+    {
+      "clustering": 204021,
+      "training": 205021
+    },
+    {
+      "clustering": 204022,
+      "training": 205022
+    },
+    {
+      "clustering": 204023,
+      "training": 205023
+    },
+    {
+      "clustering": 204024,
+      "training": 205024
+    },
+    {
+      "clustering": 204025,
+      "training": 205025
+    }
+  ]
+}
